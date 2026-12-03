@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 108" width="1200" height="108" role="img" aria-label="AI Engineer · Product Manager keywords">
+<defs>
+<linearGradient id="tg" gradientUnits="userSpaceOnUse" x1="0" x2="841" y1="0" y2="0" spreadMethod="reflect"><stop offset="0" stop-color="#9f86f7"/><stop offset="1" stop-color="#3396f4"/></linearGradient>
+<linearGradient id="mk" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".12" stop-color="#fff"/><stop offset=".88" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="108"><rect width="1200" height="108" fill="url(#mk)"/></mask>
+</defs>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display','Pretendard','Apple SD Gothic Neo','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif}
+.ra{animation:rak 48s linear infinite}@keyframes rak{from{transform:translateX(0)}to{transform:translateX(-1683px)}}
+.rb{animation:rbk 56s linear infinite}@keyframes rbk{from{transform:translateX(-1295px)}to{transform:translateX(0)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g mask="url(#m)">
+<g class="ra"><text x="0" y="40" textLength="1683" font-size="24" font-weight="600" fill="url(#tg)">Signal · Sensor Deep Learning   ·   UWB NLoS/LoS   ·   Indoor Positioning   ·   Hybrid RAG   ·   LLM   ·   VLM   ·   SAM3   ·   Qwen3-VL   ·   FLUX.2   ·   PyTorch   ·   FastAPI   ·   Spark   ·   Kafka   ·   </text><text x="1683" y="40" textLength="1683" font-size="24" font-weight="600" fill="url(#tg)">Signal · Sensor Deep Learning   ·   UWB NLoS/LoS   ·   Indoor Positioning   ·   Hybrid RAG   ·   LLM   ·   VLM   ·   SAM3   ·   Qwen3-VL   ·   FLUX.2   ·   PyTorch   ·   FastAPI   ·   Spark   ·   Kafka   ·   </text></g>
+<g class="rb"><text x="0" y="88" textLength="1295" font-size="22" font-weight="500" fill="#86868b">Product Manager   ·   6인 · 5파트 팀 리드   ·   기능 명세   ·   인수 조건   ·   Jira 스프린트   ·   매주 금요일 릴리즈   ·   Git · Jira · 문서 컨벤션   ·   파트 간 인터페이스 조율   ·   </text><text x="1295" y="88" textLength="1295" font-size="22" font-weight="500" fill="#86868b">Product Manager   ·   6인 · 5파트 팀 리드   ·   기능 명세   ·   인수 조건   ·   Jira 스프린트   ·   매주 금요일 릴리즈   ·   Git · Jira · 문서 컨벤션   ·   파트 간 인터페이스 조율   ·   </text></g>
+</g>
+</svg>

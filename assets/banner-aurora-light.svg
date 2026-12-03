@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Choe HyeongSoo — AI Engineer · Product Manager">
+<defs>
+<clipPath id="r"><rect width="1200" height="400" rx="32"/></clipPath>
+<radialGradient id="g1"><stop offset="0" stop-color="#c4b5fd" stop-opacity=".50"/><stop offset="1" stop-color="#c4b5fd" stop-opacity="0"/></radialGradient><radialGradient id="g2"><stop offset="0" stop-color="#8fa4f8" stop-opacity=".50"/><stop offset="1" stop-color="#8fa4f8" stop-opacity="0"/></radialGradient><radialGradient id="g3"><stop offset="0" stop-color="#3396f4" stop-opacity=".50"/><stop offset="1" stop-color="#3396f4" stop-opacity="0"/></radialGradient>
+<linearGradient id="tg" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#9f86f7"/><stop offset="1" stop-color="#3396f4"/></linearGradient>
+</defs>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display','Pretendard','Apple SD Gothic Neo','Segoe UI','Malgun Gothic','Noto Sans KR',sans-serif}
+.o1{animation:d1 17s ease-in-out infinite alternate}
+.o2{animation:d2 21s ease-in-out infinite alternate}
+.o3{animation:d3 19s ease-in-out infinite alternate}
+@keyframes d1{from{transform:translate(-60px,10px)}to{transform:translate(200px,-36px)}}
+@keyframes d2{from{transform:translate(90px,0)}to{transform:translate(-150px,-44px)}}
+@keyframes d3{from{transform:translate(60px,-20px)}to{transform:translate(-220px,14px)}}
+.up{animation:up 1.2s cubic-bezier(.2,.7,.2,1) backwards}
+.a2{animation-delay:.18s}.a3{animation-delay:.36s}
+@keyframes up{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#r)">
+<rect width="1200" height="400" fill="#f5f5f7"/>
+<ellipse class="o1" cx="280" cy="455" rx="430" ry="215" fill="url(#g1)"/>
+<ellipse class="o2" cx="620" cy="490" rx="470" ry="235" fill="url(#g2)"/>
+<ellipse class="o3" cx="980" cy="455" rx="410" ry="210" fill="url(#g3)"/>
+<text class="up" x="600" y="112" text-anchor="middle" font-size="15" font-weight="600" letter-spacing="5" fill="url(#tg)">AI ENGINEER  ·  PRODUCT MANAGER</text>
+<text class="up a2" x="600" y="204" text-anchor="middle" font-size="92" font-weight="700" letter-spacing="-3.5" fill="#1d1d1f">Choe HyeongSoo</text>
+<text class="up a3" x="600" y="256" text-anchor="middle" font-size="25" font-weight="500" letter-spacing="-.4" fill="#6e6e73">모델에서 멈추지 않고, 제품까지.</text>
+</g>
+<rect x=".5" y=".5" width="1199" height="399" rx="31.5" fill="none" stroke="#000000" stroke-opacity=".08"/>
+</svg>

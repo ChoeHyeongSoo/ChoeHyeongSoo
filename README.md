@@ -1,56 +1,70 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:0d1117&height=200&section=header&text=Choe%20HyeongSoo&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20%C2%B7%20AI%20%C2%B7%20Backend%20Developer&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Choe HyeongSoo banner"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-aurora-dark.svg">
+  <img src="assets/banner-aurora-light.svg" width="100%" alt="Choe HyeongSoo — AI Engineer · Product Manager">
+</picture>
 
-<a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=Signal+%26+Sensor+Data+%E2%86%92+Deep+Learning;RAG-based+AI+Services+with+FastAPI;Big+Data+Pipelines+with+Spark+%C2%B7+Kafka" alt="Typing SVG"/></a>
+<img src="assets/motion-flow.svg" width="100%" alt="AI: Signal · Sensor Deep Learning, Hybrid RAG, LLM, VLM / PM: 6인 · 5파트 팀 리드, 기능 명세, Jira 스프린트, 매주 금요일 릴리즈">
 
-**데이터로 문제를 찾고, AI와 시스템으로 해결하는 개발자**
+**문제를 정의하고, 시스템을 설계해 끝까지 구현합니다.**
 
-신호·센서 데이터 분석(UWB, 진동·전류 시계열)부터 RAG 기반 AI 서비스, 빅데이터 분산 처리까지<br/>
-데이터에서 출발해 실제 동작하는 시스템으로 연결하는 일을 합니다.
+모델에서 멈추지 않고, 팀을 이끌어 실제로 쓰이는 제품으로 완성합니다.
 
-<img src="https://img.shields.io/badge/Pusan,%20Korea-1f6feb?style=flat-square&logo=googlemaps&logoColor=white" alt="Pusan, Korea"/>
-<img src="https://komarev.com/ghpvc/?username=ChoeHyeongSoo&color=1f6feb&style=flat-square&label=Profile+Views" alt="Profile views"/>
+<img src="https://img.shields.io/badge/Pusan,%20Korea-3396f4?style=flat-square&logo=googlemaps&logoColor=white" alt="Pusan, Korea"/>
+<img src="https://komarev.com/ghpvc/?username=ChoeHyeongSoo&color=3396f4&style=flat-square&label=Profile+Views" alt="Profile views"/>
 
 </div>
 
----
-
-### 🛠 Tech Stack
-
-**AI / Data**&nbsp;
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/ChromaDB-FC9440?style=flat-square"/>
-<img src="https://img.shields.io/badge/Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white"/>
-
-**Backend / Infra**&nbsp;
-<img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-
----
-
-### 🚀 Featured Projects
+### Featured Projects
 
 | Project | Description | Stack |
 |---|---|---|
-| 🧥 [**Vintib**](https://github.com/Team-vintib/Vintib-AI) | 빈티지 의류 라이브 경매 플랫폼 Vintib AI 엔진 : 상품 분류·하자 검수·시세 조회 / 가상 시착 / 라이브 채팅 판정·RAG 답변 | FastAPI · Redis · pgvector · SAM3 · Qwen3-VL · FLUX.2 |
-| 🌉 [**DevBridge AX**](https://github.com/DevBridge-AX/devbridge-ai-engine) | FastAPI 및 하이브리드 RAG 기반 지능형 문서 분석 및 개발 컨텍스트 AI 엔진 | FastAPI · Spring Boot · ChromaDB · MySQL |
-| 🚇 [**숨길 · SUMGIL**](https://github.com/Bunsan-Vacance/SUMGIL) | 서울시 공공데이터를 Spark·Kafka로 분산 처리해 지하철 혼잡도와 따릉이 재고를 예측하고, 최단시간 경로와 혼잡회피 경로를 안내하는 길찾기 서비스 | Kafka · Spark · LightGBM · Spring Boot · React |
-| 🏭 [**KAMP 제조 AI 경진대회**](https://github.com/ChoeHyeongSoo/KAMP-Manufacturing-AI) | [K-인공지능 제조데이터 분석 경진대회] 제조 이상·불량 예측 AI 모델 개발 및 오류분석 | Python · scikit-learn |
-| 📡 [**UWB NLoS/LoS Classification**](https://github.com/ChoeHyeongSoo/UWB-NLoS-LoS-Classification-for-KF) ⭐19 | Research of UWB NLoS/LoS Classification Using ML | PyTorch · DNN/CNN/LSTM |
-| 📍 [**UWB Indoor Positioning**](https://github.com/ChoeHyeongSoo/UWB-based-Indoor-Positioning-Using-Deep-Learning) | Research of UWB based Indoor Positioning Using Deep Learning | PyTorch · DWM-1000 |
+| 🥁 [**SSAPLASH**](https://github.com/SSAPLASH/SSAPLASH)<br/><img src="assets/role-pm.svg" height="20" alt="PM(팀장)"/> <img src="assets/role-frontend.svg" height="20" alt="Frontend"/> | IMU 센서 기반 에어드럼 서비스 | React 19 · TypeScript · Zustand · TanStack Query · Web Bluetooth |
+| 🧥 [**Vintib**](https://github.com/Team-vintib/Vintib-AI)<br/><img src="assets/role-lead.svg" height="20" alt="팀장"/> <img src="assets/role-ai.svg" height="20" alt="AI"/> | 실시간 빈티지 라이브 경매 플랫폼 | FastAPI · Redis · pgvector · SAM3 · Qwen3-VL |
+| 🌉 [**DevBridge AX**](https://github.com/DevBridge-AX)<br/><img src="assets/role-fullstack.svg" height="20" alt="Full-stack"/> | RAG 기반 사내 협업 효율화 툴 | Vue 3 · Spring Boot · FastAPI · ChromaDB · MySQL |
+| 🚇 [**숨길 · SUMGIL**](https://github.com/Bunsan-Vacance/SUMGIL)<br/><img src="assets/role-pm.svg" height="20" alt="PM(팀장)"/> <img src="assets/role-ai-data.svg" height="20" alt="AI/Data"/> | 지하철 혼잡도 & 따릉이 활용 최적/최단 경로 안내 서비스 | Kafka · Spark · LightGBM · Spring Boot · React |
+| 🏭 [**KAMP 제조 AI 경진대회**](https://github.com/ChoeHyeongSoo/KAMP-Manufacturing-AI) | 제조 이상/불량 예측 AI 모델 개발 및 오류 분석 | Python · scikit-learn |
+| 📡 [**UWB NLoS/LoS Classification**](https://github.com/ChoeHyeongSoo/UWB-NLoS-LoS-Classification-for-KF) ⭐19 | 딥러닝 기반 UWB NLoS/LoS 분류 연구 | PyTorch · DNN/CNN/LSTM |
+| 📍 [**UWB Indoor Positioning**](https://github.com/ChoeHyeongSoo/UWB-based-Indoor-Positioning-Using-Deep-Learning)<br/><img src="assets/role-first-author.svg" height="20" alt="제1저자"/> | 딥러닝 기반 UWB 실내 측위 연구 | PyTorch · DWM-1000 |
 
----
+### Tech Stack
 
-### 📊 GitHub Stats
+**AI / Data**&nbsp;
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"/>
+<img src="https://img.shields.io/badge/ChromaDB-FC9440?style=flat-square" alt="ChromaDB"/>
+<img src="https://img.shields.io/badge/Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="Spark"/>
+<img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka"/>
+
+**Product**&nbsp;
+<img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" alt="Jira"/>
+<img src="https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white" alt="Notion"/>
+<img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma"/>
+<img src="https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab"/>
+
+**Frontend**&nbsp;
+<img src="https://img.shields.io/badge/React%2019-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19"/>
+<img src="https://img.shields.io/badge/Vue%203-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue 3"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite"/>
+<img src="https://img.shields.io/badge/Zustand-443E38?style=flat-square" alt="Zustand"/>
+<img src="https://img.shields.io/badge/TanStack%20Query-FF4154?style=flat-square&logo=reactquery&logoColor=white" alt="TanStack Query"/>
+<img src="https://img.shields.io/badge/Web%20Bluetooth-0082FC?style=flat-square&logo=bluetooth&logoColor=white" alt="Web Bluetooth"/>
+<img src="https://img.shields.io/badge/ONNX%20Runtime%20Web-005CED?style=flat-square&logo=onnx&logoColor=white" alt="ONNX Runtime Web"/>
+
+**Backend / Infra**&nbsp;
+<img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
+<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+
+### GitHub Stats
 
 <div align="center">
 
@@ -62,5 +76,3 @@
 <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ChoeHyeongSoo&theme=github_dark" alt="Profile summary"/>
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:0d1117&height=100&section=footer" width="100%" alt=""/>
