@@ -180,10 +180,36 @@ def role(label, color):
 </svg>
 '''
 
+# Featured Projects 표의 프로젝트명. GitHub README는 글자 크기를 못 키우므로 이모지 + 18px 워드마크 SVG로 그린다.
+# 글자색은 GitHub 본문색(다크 화면용 흰색 / 라이트 화면용 검정) 두 벌. README에서는 링크 주소 끝의
+# #gh-dark-mode-only / #gh-light-mode-only로 테마에 맞는 쪽만 보이게 한다(<picture>는 링크 안에서 깨진다).
+# textLength로 폭을 고정해 다른 OS 글꼴에서도 잘리지 않는다.
+# 이름이 긴 UWB NLoS/LoS Classification은 두 줄(-2는 이모지 없이 같은 들여쓰기)로 나눈다
+NAME_X = 26   # 이모지 자리. 글자는 항상 여기서 시작한다
+NAME_FG = {'dark': '#f0f6fc', 'light': '#1f2328'}
+NAMES = {
+  'ssaplash': ('🥁', 'SSAPLASH'), 'vintib': ('🧥', 'Vintib'), 'devbridge': ('🌉', 'DevBridge AX'), 'sumgil': ('🚇', '숨길 · SUMGIL'),
+  'kamp': ('🏭', 'KAMP 제조 AI 경진대회'), 'uwb-nlos': ('📡', 'UWB NLoS/LoS'), 'uwb-nlos-2': ('', 'Classification'),
+  'uwb-ips': ('📍', 'UWB Indoor Positioning'),
+}
+def name(emoji, label, fg, fs=18):
+    import html
+    w = measure(label, fs, 700) or round(sum(fs * (0.9 if ord(c) > 0x3000 else 0.6 if c != ' ' else 0.27) for c in label))
+    W = NAME_X + w + 4
+    aria = html.escape(f'{emoji} {label}'.strip())
+    em = f'<text x="1" y="19" font-size="16" style="font-family:\'Apple Color Emoji\',\'Segoe UI Emoji\',\'Noto Color Emoji\',sans-serif">{emoji}</text>\n' if emoji else ''
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} 26" width="{W}" height="26" role="img" aria-label="{aria}">
+{em}<text x="{NAME_X}" y="19.5" font-size="{fs}" font-weight="700" fill="{fg}" textLength="{w}" lengthAdjust="spacingAndGlyphs" style="font-family:{F}">{html.escape(label)}</text>
+</svg>
+'''
+
 for t in THEMES:
     (OUT/f'banner-aurora-{t}.svg').write_text(aurora(t))
 for k, (label, color) in ROLES.items():
     (OUT/f'role-{k}.svg').write_text(role(label, color))
+for k, (emoji, label) in NAMES.items():
+    for t, fg in NAME_FG.items():
+        (OUT/f'name-{k}-{t}.svg').write_text(name(emoji, label, fg))
 (OUT/'motion-flow.svg').write_text(flow())   # motion-swap.svg는 swap()으로 다시 만들 수 있다
 # 카드형 Featured용 커버는 cover()로 다시 만들 수 있다
 print(sorted(p.name for p in OUT.iterdir()))

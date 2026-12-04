@@ -18,21 +18,59 @@
 
 ### Featured Projects
 
-| Project | Description | Stack |
-|---|---|---|
-| 🥁 [**SSAPLASH**](https://github.com/SSAPLASH/SSAPLASH)<br/><img src="assets/role-pm.svg" height="20" alt="PM(팀장)"/> <img src="assets/role-frontend.svg" height="20" alt="Frontend"/> | IMU 센서 기반 에어드럼 서비스 | React 19 · TypeScript · Zustand · TanStack Query · Web Bluetooth |
-| 🧥 [**Vintib**](https://github.com/Team-vintib/Vintib-AI)<br/><img src="assets/role-lead.svg" height="20" alt="팀장"/> <img src="assets/role-ai.svg" height="20" alt="AI"/> | 실시간 빈티지 라이브 경매 플랫폼 | FastAPI · Redis · pgvector · SAM3 · Qwen3-VL |
-| 🌉 [**DevBridge AX**](https://github.com/DevBridge-AX)<br/><img src="assets/role-fullstack.svg" height="20" alt="Full-stack"/> | RAG 기반 사내 협업 효율화 툴 | Vue 3 · Spring Boot · FastAPI · ChromaDB · MySQL |
-| 🚇 [**숨길 · SUMGIL**](https://github.com/Bunsan-Vacance/SUMGIL)<br/><img src="assets/role-pm.svg" height="20" alt="PM(팀장)"/> <img src="assets/role-ai-data.svg" height="20" alt="AI/Data"/> | 지하철 혼잡도 & 따릉이 활용 최적/최단 경로 안내 서비스 | Kafka · Spark · LightGBM · Spring Boot · React |
-| 🏭 [**KAMP 제조 AI 경진대회**](https://github.com/ChoeHyeongSoo/KAMP-Manufacturing-AI) | 제조 이상/불량 예측 AI 모델 개발 및 오류 분석 | Python · scikit-learn |
-| 📡 [**UWB NLoS/LoS Classification**](https://github.com/ChoeHyeongSoo/UWB-NLoS-LoS-Classification-for-KF) ⭐19 | 딥러닝 기반 UWB NLoS/LoS 분류 연구 | PyTorch · DNN/CNN/LSTM |
-| 📍 [**UWB Indoor Positioning**](https://github.com/ChoeHyeongSoo/UWB-based-Indoor-Positioning-Using-Deep-Learning)<br/><img src="assets/role-first-author.svg" height="20" alt="제1저자"/> | 딥러닝 기반 UWB 실내 측위 연구 | PyTorch · DWM-1000 |
+<table>
+<thead>
+<tr>
+<th width="262">Project</th>
+<th>Description</th>
+<th width="320">Stack</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td nowrap><a href="https://github.com/SSAPLASH/SSAPLASH#gh-dark-mode-only"><img src="assets/name-ssaplash-dark.svg" height="26" alt="🥁 SSAPLASH"/></a><a href="https://github.com/SSAPLASH/SSAPLASH#gh-light-mode-only"><img src="assets/name-ssaplash-light.svg" height="26" alt="🥁 SSAPLASH"/></a><br/><img src="assets/role-pm.svg" height="20" alt="PM(팀장)"/> <img src="assets/role-frontend.svg" height="20" alt="Frontend"/></td>
+<td nowrap>IMU 센서 기반 에어드럼 서비스</td>
+<td nowrap>React 19 · TypeScript · Zustand<br/>TanStack Query · Web Bluetooth</td>
+</tr>
+<tr>
+<td nowrap><a href="https://github.com/Team-vintib/Vintib-AI#gh-dark-mode-only"><img src="assets/name-vintib-dark.svg" height="26" alt="🧥 Vintib"/></a><a href="https://github.com/Team-vintib/Vintib-AI#gh-light-mode-only"><img src="assets/name-vintib-light.svg" height="26" alt="🧥 Vintib"/></a><br/><img src="assets/role-lead.svg" height="20" alt="팀장"/> <img src="assets/role-ai.svg" height="20" alt="AI"/></td>
+<td nowrap>실시간 빈티지 라이브 경매 플랫폼</td>
+<td nowrap>FastAPI · Redis · pgvector<br/>SAM3 · Qwen3-VL</td>
+</tr>
+<tr>
+<td nowrap><a href="https://github.com/DevBridge-AX#gh-dark-mode-only"><img src="assets/name-devbridge-dark.svg" height="26" alt="🌉 DevBridge AX"/></a><a href="https://github.com/DevBridge-AX#gh-light-mode-only"><img src="assets/name-devbridge-light.svg" height="26" alt="🌉 DevBridge AX"/></a><br/><img src="assets/role-fullstack.svg" height="20" alt="Full-stack"/></td>
+<td nowrap>RAG 기반 사내 협업 효율화 툴</td>
+<td nowrap>Vue 3 · Spring Boot · FastAPI<br/>ChromaDB · MySQL</td>
+</tr>
+<tr>
+<td nowrap><a href="https://github.com/Bunsan-Vacance/SUMGIL#gh-dark-mode-only"><img src="assets/name-sumgil-dark.svg" height="26" alt="🚇 숨길 · SUMGIL"/></a><a href="https://github.com/Bunsan-Vacance/SUMGIL#gh-light-mode-only"><img src="assets/name-sumgil-light.svg" height="26" alt="🚇 숨길 · SUMGIL"/></a><br/><img src="assets/role-pm.svg" height="20" alt="PM(팀장)"/> <img src="assets/role-ai-data.svg" height="20" alt="AI/Data"/></td>
+<td nowrap>지하철 혼잡도 & 따릉이 활용<br/>최적/최단 경로 안내 서비스</td>
+<td nowrap>Kafka · Spark · LightGBM<br/>Spring Boot · React</td>
+</tr>
+<tr>
+<td nowrap><a href="https://github.com/ChoeHyeongSoo/KAMP-Manufacturing-AI#gh-dark-mode-only"><img src="assets/name-kamp-dark.svg" height="26" alt="🏭 KAMP 제조 AI 경진대회"/></a><a href="https://github.com/ChoeHyeongSoo/KAMP-Manufacturing-AI#gh-light-mode-only"><img src="assets/name-kamp-light.svg" height="26" alt="🏭 KAMP 제조 AI 경진대회"/></a></td>
+<td nowrap>제조 이상/불량 예측 AI 모델<br/>개발 및 오류 분석</td>
+<td nowrap>Python · scikit-learn</td>
+</tr>
+<tr>
+<td nowrap><a href="https://github.com/ChoeHyeongSoo/UWB-NLoS-LoS-Classification-for-KF#gh-dark-mode-only"><img src="assets/name-uwb-nlos-dark.svg" height="26" alt="📡 UWB NLoS/LoS"/><br/><img src="assets/name-uwb-nlos-2-dark.svg" height="26" align="absmiddle" alt="Classification"/></a><a href="https://github.com/ChoeHyeongSoo/UWB-NLoS-LoS-Classification-for-KF#gh-light-mode-only"><img src="assets/name-uwb-nlos-light.svg" height="26" alt="📡 UWB NLoS/LoS"/><br/><img src="assets/name-uwb-nlos-2-light.svg" height="26" align="absmiddle" alt="Classification"/></a> ⭐ 19</td>
+<td nowrap>딥러닝 기반 UWB NLoS/LoS<br/>분류 연구</td>
+<td nowrap>PyTorch · DNN/CNN/LSTM</td>
+</tr>
+<tr>
+<td nowrap><a href="https://github.com/ChoeHyeongSoo/UWB-based-Indoor-Positioning-Using-Deep-Learning#gh-dark-mode-only"><img src="assets/name-uwb-ips-dark.svg" height="26" alt="📍 UWB Indoor Positioning"/></a><a href="https://github.com/ChoeHyeongSoo/UWB-based-Indoor-Positioning-Using-Deep-Learning#gh-light-mode-only"><img src="assets/name-uwb-ips-light.svg" height="26" alt="📍 UWB Indoor Positioning"/></a><br/><img src="assets/role-first-author.svg" height="20" alt="제1저자"/></td>
+<td nowrap>딥러닝 기반 UWB 실내 측위 연구</td>
+<td nowrap>PyTorch · DWM-1000</td>
+</tr>
+</tbody>
+</table>
 
 ### Tech Stack
 
 **AI / Data**&nbsp;
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"/>
 <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"/>
 <img src="https://img.shields.io/badge/ChromaDB-FC9440?style=flat-square" alt="ChromaDB"/>
